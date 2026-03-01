@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\dpoudel\\source\\repos\\DDD\\Demo\\CoolShop.Demo.csproj": {}
+    "D:\\Projects\\Personal\\Practice\\DDD\\Demo\\CoolShop.Demo.csproj": {}
   },
   "projects": {
-    "C:\\Users\\dpoudel\\source\\repos\\DDD\\Application\\CoolShop.Application.csproj": {
+    "D:\\Projects\\Personal\\Practice\\DDD\\Application\\CoolShop.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Application\\CoolShop.Application.csproj",
+        "projectUniqueName": "D:\\Projects\\Personal\\Practice\\DDD\\Application\\CoolShop.Application.csproj",
         "projectName": "CoolShop.Application",
-        "projectPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Application\\CoolShop.Application.csproj",
-        "packagesPath": "C:\\Users\\dpoudel\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Application\\obj\\",
+        "projectPath": "D:\\Projects\\Personal\\Practice\\DDD\\Application\\CoolShop.Application.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "D:\\Projects\\Personal\\Practice\\DDD\\Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\dpoudel\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,17 +26,18 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\dpoudel\\source\\repos\\DDD\\Data\\CoolShop.Data.csproj": {
-                "projectPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Data\\CoolShop.Data.csproj"
+              "D:\\Projects\\Personal\\Practice\\DDD\\Data\\CoolShop.Data.csproj": {
+                "projectPath": "D:\\Projects\\Personal\\Practice\\DDD\\Data\\CoolShop.Data.csproj"
               },
-              "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\CoolShop.Domain.csproj": {
-                "projectPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\CoolShop.Domain.csproj"
+              "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\CoolShop.Domain.csproj": {
+                "projectPath": "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\CoolShop.Domain.csproj"
               }
             }
           }
@@ -67,6 +68,20 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
@@ -76,20 +91,20 @@
         }
       }
     },
-    "C:\\Users\\dpoudel\\source\\repos\\DDD\\Data\\CoolShop.Data.csproj": {
+    "D:\\Projects\\Personal\\Practice\\DDD\\Data\\CoolShop.Data.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Data\\CoolShop.Data.csproj",
+        "projectUniqueName": "D:\\Projects\\Personal\\Practice\\DDD\\Data\\CoolShop.Data.csproj",
         "projectName": "CoolShop.Data",
-        "projectPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Data\\CoolShop.Data.csproj",
-        "packagesPath": "C:\\Users\\dpoudel\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Data\\obj\\",
+        "projectPath": "D:\\Projects\\Personal\\Practice\\DDD\\Data\\CoolShop.Data.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "D:\\Projects\\Personal\\Practice\\DDD\\Data\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\dpoudel\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -98,14 +113,15 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\CoolShop.Domain.csproj": {
-                "projectPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\CoolShop.Domain.csproj"
+              "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\CoolShop.Domain.csproj": {
+                "projectPath": "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\CoolShop.Domain.csproj"
               }
             }
           }
@@ -142,6 +158,20 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
@@ -151,20 +181,20 @@
         }
       }
     },
-    "C:\\Users\\dpoudel\\source\\repos\\DDD\\Demo\\CoolShop.Demo.csproj": {
+    "D:\\Projects\\Personal\\Practice\\DDD\\Demo\\CoolShop.Demo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Demo\\CoolShop.Demo.csproj",
+        "projectUniqueName": "D:\\Projects\\Personal\\Practice\\DDD\\Demo\\CoolShop.Demo.csproj",
         "projectName": "CoolShop.Demo",
-        "projectPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Demo\\CoolShop.Demo.csproj",
-        "packagesPath": "C:\\Users\\dpoudel\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Demo\\obj\\",
+        "projectPath": "D:\\Projects\\Personal\\Practice\\DDD\\Demo\\CoolShop.Demo.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "D:\\Projects\\Personal\\Practice\\DDD\\Demo\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\dpoudel\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -173,20 +203,21 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\dpoudel\\source\\repos\\DDD\\Application\\CoolShop.Application.csproj": {
-                "projectPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Application\\CoolShop.Application.csproj"
+              "D:\\Projects\\Personal\\Practice\\DDD\\Application\\CoolShop.Application.csproj": {
+                "projectPath": "D:\\Projects\\Personal\\Practice\\DDD\\Application\\CoolShop.Application.csproj"
               },
-              "C:\\Users\\dpoudel\\source\\repos\\DDD\\Data\\CoolShop.Data.csproj": {
-                "projectPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Data\\CoolShop.Data.csproj"
+              "D:\\Projects\\Personal\\Practice\\DDD\\Data\\CoolShop.Data.csproj": {
+                "projectPath": "D:\\Projects\\Personal\\Practice\\DDD\\Data\\CoolShop.Data.csproj"
               },
-              "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\CoolShop.Domain.csproj": {
-                "projectPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\CoolShop.Domain.csproj"
+              "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\CoolShop.Domain.csproj": {
+                "projectPath": "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\CoolShop.Domain.csproj"
               }
             }
           }
@@ -217,6 +248,24 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
@@ -226,20 +275,20 @@
         }
       }
     },
-    "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\CoolShop.Domain.csproj": {
+    "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\CoolShop.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\CoolShop.Domain.csproj",
+        "projectUniqueName": "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\CoolShop.Domain.csproj",
         "projectName": "CoolShop.Domain",
-        "projectPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\CoolShop.Domain.csproj",
-        "packagesPath": "C:\\Users\\dpoudel\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\obj\\",
+        "projectPath": "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\CoolShop.Domain.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\dpoudel\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -248,6 +297,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -282,6 +332,20 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"

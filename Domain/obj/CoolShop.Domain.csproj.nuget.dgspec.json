@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\CoolShop.Domain.csproj": {}
+    "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\CoolShop.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\CoolShop.Domain.csproj": {
+    "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\CoolShop.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\CoolShop.Domain.csproj",
+        "projectUniqueName": "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\CoolShop.Domain.csproj",
         "projectName": "CoolShop.Domain",
-        "projectPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\CoolShop.Domain.csproj",
-        "packagesPath": "C:\\Users\\dpoudel\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\obj\\",
+        "projectPath": "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\CoolShop.Domain.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "D:\\Projects\\Personal\\Practice\\DDD\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\dpoudel\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -60,6 +61,20 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"

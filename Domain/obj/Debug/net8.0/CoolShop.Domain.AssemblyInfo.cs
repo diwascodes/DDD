@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CoolShop.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07231abda92047a6f374ddf39bf7c1498471d386")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6329d9a0b0255436e5d43d857edb22625d2e8507")]
 [assembly: System.Reflection.AssemblyProductAttribute("CoolShop.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CoolShop.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
