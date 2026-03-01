@@ -1,0 +1,15 @@
+C:\Users\dpoudel\source\repos\DDD\Data\bin\Debug\net8.0\CoolShop.Data.deps.json
+C:\Users\dpoudel\source\repos\DDD\Data\bin\Debug\net8.0\CoolShop.Data.dll
+C:\Users\dpoudel\source\repos\DDD\Data\bin\Debug\net8.0\CoolShop.Data.pdb
+C:\Users\dpoudel\source\repos\DDD\Data\bin\Debug\net8.0\CoolShop.Domain.dll
+C:\Users\dpoudel\source\repos\DDD\Data\bin\Debug\net8.0\CoolShop.Domain.pdb
+C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\CoolShop.Data.csproj.AssemblyReference.cache
+C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\CoolShop.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\CoolShop.Data.AssemblyInfoInputs.cache
+C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\CoolShop.Data.AssemblyInfo.cs
+C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\CoolShop.Data.csproj.CoreCompileInputs.cache
+C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\CoolShop.6F76FB80.Up2Date
+C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\CoolShop.Data.dll
+C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\refint\CoolShop.Data.dll
+C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\CoolShop.Data.pdb
+C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\ref\CoolShop.Data.dll

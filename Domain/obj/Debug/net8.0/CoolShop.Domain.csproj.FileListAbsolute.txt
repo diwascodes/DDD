@@ -1,0 +1,11 @@
+C:\Users\dpoudel\source\repos\DDD\Domain\bin\Debug\net8.0\CoolShop.Domain.deps.json
+C:\Users\dpoudel\source\repos\DDD\Domain\bin\Debug\net8.0\CoolShop.Domain.dll
+C:\Users\dpoudel\source\repos\DDD\Domain\bin\Debug\net8.0\CoolShop.Domain.pdb
+C:\Users\dpoudel\source\repos\DDD\Domain\obj\Debug\net8.0\CoolShop.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dpoudel\source\repos\DDD\Domain\obj\Debug\net8.0\CoolShop.Domain.AssemblyInfoInputs.cache
+C:\Users\dpoudel\source\repos\DDD\Domain\obj\Debug\net8.0\CoolShop.Domain.AssemblyInfo.cs
+C:\Users\dpoudel\source\repos\DDD\Domain\obj\Debug\net8.0\CoolShop.Domain.csproj.CoreCompileInputs.cache
+C:\Users\dpoudel\source\repos\DDD\Domain\obj\Debug\net8.0\CoolShop.Domain.dll
+C:\Users\dpoudel\source\repos\DDD\Domain\obj\Debug\net8.0\refint\CoolShop.Domain.dll
+C:\Users\dpoudel\source\repos\DDD\Domain\obj\Debug\net8.0\CoolShop.Domain.pdb
+C:\Users\dpoudel\source\repos\DDD\Domain\obj\Debug\net8.0\ref\CoolShop.Domain.dll
