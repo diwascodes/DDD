@@ -14,7 +14,7 @@ namespace CoolShop.Demo
             // 1. SETUP (Infrastructure)
             // In a real app, this connection string would come from config.
             // We use the Repository interface so we can swap AdoNet with EF later.
-            var repo = new AdoNetCustomerRepository("Server=myServer;Database=CoolShop;User Id=myUser;Password=myPassword;"); 
+            var repo = new AdoNetCustomerRepository("Data Source=(localdb)\\mssqllocaldb;Initial Catalog=DesignPatternDB;Integrated Security=True;TrustServerCertificate=True"); 
             var service = new CustomerService(repo);
 
             // 2. DOMAIN LOGIC (Thinking in DDD)

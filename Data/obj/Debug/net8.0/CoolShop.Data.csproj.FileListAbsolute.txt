@@ -13,3 +13,4 @@ C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\CoolShop.Data.dll
 C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\refint\CoolShop.Data.dll
 C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\CoolShop.Data.pdb
 C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\ref\CoolShop.Data.dll
+C:\Users\dpoudel\source\repos\DDD\Data\obj\Debug\net8.0\CoolShop.Data.sourcelink.json

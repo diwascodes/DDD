@@ -26,3 +26,4 @@ C:\Users\dpoudel\source\repos\DDD\Demo\obj\Debug\net8.0\refint\CoolShop.Demo.dll
 C:\Users\dpoudel\source\repos\DDD\Demo\obj\Debug\net8.0\CoolShop.Demo.pdb
 C:\Users\dpoudel\source\repos\DDD\Demo\obj\Debug\net8.0\CoolShop.Demo.genruntimeconfig.cache
 C:\Users\dpoudel\source\repos\DDD\Demo\obj\Debug\net8.0\ref\CoolShop.Demo.dll
+C:\Users\dpoudel\source\repos\DDD\Demo\obj\Debug\net8.0\CoolShop.Demo.sourcelink.json

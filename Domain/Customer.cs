@@ -16,7 +16,7 @@ namespace CoolShop.Domain
         public string PhoneNumber { get; set; }
         public decimal BillAmount { get; set; }
         public DateTime BillDate { get; set; }
-        public string CustomerAddress { get; set; }
+        public string Address { get; set; }
         public CustomerType Type { get; set; }
     }
 
@@ -91,7 +91,7 @@ namespace CoolShop.Domain
                 PhoneNumber = this.PhoneNumber,
                 BillAmount = this.BillAmount,
                 BillDate = this.BillDate,
-                CustomerAddress = this.CustomerAddress,
+                Address = this.CustomerAddress,
                 Type = this.Type
             };
         }
@@ -104,7 +104,7 @@ namespace CoolShop.Domain
                 this.PhoneNumber = _memento.PhoneNumber;
                 this.BillAmount = _memento.BillAmount;
                 this.BillDate = _memento.BillDate;
-                this.CustomerAddress = _memento.CustomerAddress;
+                this.CustomerAddress = _memento.Address;
                 this.Type = _memento.Type;
             }
         }

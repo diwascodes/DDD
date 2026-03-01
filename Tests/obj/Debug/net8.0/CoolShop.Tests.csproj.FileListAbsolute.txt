@@ -161,3 +161,4 @@ C:\Users\dpoudel\source\repos\DDD\Tests\obj\Debug\net8.0\refint\CoolShop.Tests.d
 C:\Users\dpoudel\source\repos\DDD\Tests\obj\Debug\net8.0\CoolShop.Tests.pdb
 C:\Users\dpoudel\source\repos\DDD\Tests\obj\Debug\net8.0\CoolShop.Tests.genruntimeconfig.cache
 C:\Users\dpoudel\source\repos\DDD\Tests\obj\Debug\net8.0\ref\CoolShop.Tests.dll
+C:\Users\dpoudel\source\repos\DDD\Tests\obj\Debug\net8.0\CoolShop.Tests.sourcelink.json

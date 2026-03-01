@@ -15,3 +15,4 @@ C:\Users\dpoudel\source\repos\DDD\Application\obj\Debug\net8.0\CoolShop.Applicat
 C:\Users\dpoudel\source\repos\DDD\Application\obj\Debug\net8.0\refint\CoolShop.Application.dll
 C:\Users\dpoudel\source\repos\DDD\Application\obj\Debug\net8.0\CoolShop.Application.pdb
 C:\Users\dpoudel\source\repos\DDD\Application\obj\Debug\net8.0\ref\CoolShop.Application.dll
+C:\Users\dpoudel\source\repos\DDD\Application\obj\Debug\net8.0\CoolShop.Application.sourcelink.json

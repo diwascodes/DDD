@@ -12,7 +12,7 @@ namespace CoolShop.Tests.Infrastructure
     {
         // NOTE: These tests require a real SQL Server instance.
         // In DDD, we often use a dedicated 'Test' database that is reset before each run.
-        private const string TestConnString = "Server=(localdb)\\mssqllocaldb;Database=CoolShopTest;Trusted_Connection=True;";
+        private const string TestConnString = "Data Source=(localdb)\\mssqllocaldb;Initial Catalog=DesignPatternDB;Integrated Security=True;TrustServerCertificate=True";
 
         [Fact(Skip = "Requires local SQL Server instance")]
         public void Scenario1_Create_A_Lead_And_Verify_Persistence()

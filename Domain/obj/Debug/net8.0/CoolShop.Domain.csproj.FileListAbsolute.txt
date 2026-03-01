@@ -9,3 +9,4 @@ C:\Users\dpoudel\source\repos\DDD\Domain\obj\Debug\net8.0\CoolShop.Domain.dll
 C:\Users\dpoudel\source\repos\DDD\Domain\obj\Debug\net8.0\refint\CoolShop.Domain.dll
 C:\Users\dpoudel\source\repos\DDD\Domain\obj\Debug\net8.0\CoolShop.Domain.pdb
 C:\Users\dpoudel\source\repos\DDD\Domain\obj\Debug\net8.0\ref\CoolShop.Domain.dll
+C:\Users\dpoudel\source\repos\DDD\Domain\obj\Debug\net8.0\CoolShop.Domain.sourcelink.json

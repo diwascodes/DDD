@@ -3,24 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\dpoudel\\source\\repos\\DDD\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Tests\\CoolShop.Tests.csproj|c:\\users\\dpoudel\\source\\repos\\ddd\\tests\\infrastructure\\infrastructuretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Tests\\CoolShop.Tests.csproj|solutionrelative:tests\\infrastructure\\infrastructuretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Data\\CoolShop.Data.csproj|c:\\users\\dpoudel\\source\\repos\\ddd\\data\\adonetcustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Data\\CoolShop.Data.csproj|solutionrelative:data\\adonetcustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D9896A13-8E5F-4E3F-9A52-78A1D34A7B2D}|Domain\\CoolShop.Domain.csproj|c:\\users\\dpoudel\\source\\repos\\ddd\\domain\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D9896A13-8E5F-4E3F-9A52-78A1D34A7B2D}|Domain\\CoolShop.Domain.csproj|solutionrelative:domain\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Tests\\CoolShop.Tests.csproj|c:\\users\\dpoudel\\source\\repos\\ddd\\tests\\domain\\domaintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Tests\\CoolShop.Tests.csproj|solutionrelative:tests\\domain\\domaintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Tests\\CoolShop.Tests.csproj|c:\\users\\dpoudel\\source\\repos\\ddd\\tests\\application\\applicationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Tests\\CoolShop.Tests.csproj|solutionrelative:tests\\application\\applicationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Demo\\CoolShop.Demo.csproj|c:\\users\\dpoudel\\source\\repos\\ddd\\demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Demo\\CoolShop.Demo.csproj|solutionrelative:demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Tests\\CoolShop.Tests.csproj|c:\\users\\dpoudel\\source\\repos\\ddd\\tests\\infrastructure\\infrastructuretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Tests\\CoolShop.Tests.csproj|solutionrelative:tests\\infrastructure\\infrastructuretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Tests\\CoolShop.Tests.csproj|c:\\users\\dpoudel\\source\\repos\\ddd\\tests\\application\\applicationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Tests\\CoolShop.Tests.csproj|solutionrelative:tests\\application\\applicationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Tests\\CoolShop.Tests.csproj|c:\\users\\dpoudel\\source\\repos\\ddd\\tests\\domain\\domaintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9D9AC12-7F5E-4B2E-8E52-6C91D34A7B2D}|Tests\\CoolShop.Tests.csproj|solutionrelative:tests\\domain\\domaintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,39 +50,52 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
+              "Title": "AdoNetCustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Data\\AdoNetCustomerRepository.cs",
+              "RelativeDocumentMoniker": "Data\\AdoNetCustomerRepository.cs",
+              "ToolTip": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Data\\AdoNetCustomerRepository.cs",
+              "RelativeToolTip": "Data\\AdoNetCustomerRepository.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowB8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T20:35:32.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "InfrastructureTests.cs",
               "DocumentMoniker": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Tests\\Infrastructure\\InfrastructureTests.cs",
               "RelativeDocumentMoniker": "Tests\\Infrastructure\\InfrastructureTests.cs",
               "ToolTip": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Tests\\Infrastructure\\InfrastructureTests.cs",
               "RelativeToolTip": "Tests\\Infrastructure\\InfrastructureTests.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAFsAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAMwEIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T18:52:49.011Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "ApplicationTests.cs",
               "DocumentMoniker": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Tests\\Application\\ApplicationTests.cs",
               "RelativeDocumentMoniker": "Tests\\Application\\ApplicationTests.cs",
               "ToolTip": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Tests\\Application\\ApplicationTests.cs",
               "RelativeToolTip": "Tests\\Application\\ApplicationTests.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAgwCAAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAABdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T18:50:33.741Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Customer.cs",
               "DocumentMoniker": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\Customer.cs",
               "RelativeDocumentMoniker": "Domain\\Customer.cs",
               "ToolTip": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Domain\\Customer.cs",
               "RelativeToolTip": "Domain\\Customer.cs",
-              "ViewState": "AgIAAHQAAAAAAAAAAAAtwI4AAAA4AAAAAAAAAA==",
+              "ViewState": "AgIAADcAAAAAAAAAAAAhwG8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T18:12:54.845Z",
               "EditorCaption": ""
@@ -91,20 +108,20 @@
               "RelativeDocumentMoniker": "Demo\\Program.cs",
               "ToolTip": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Demo\\Program.cs",
               "RelativeToolTip": "Demo\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBYAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwBAAAAB4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T18:12:34.275Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "DomainTests.cs",
               "DocumentMoniker": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Tests\\Domain\\DomainTests.cs",
               "RelativeDocumentMoniker": "Tests\\Domain\\DomainTests.cs",
               "ToolTip": "C:\\Users\\dpoudel\\source\\repos\\DDD\\Tests\\Domain\\DomainTests.cs",
               "RelativeToolTip": "Tests\\Domain\\DomainTests.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAYwDwAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T18:12:29.463Z",
               "EditorCaption": ""

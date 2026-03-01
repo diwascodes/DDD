@@ -18,7 +18,7 @@ namespace CoolShop.Data
         {
             using (SqlConnection conn = new SqlConnection(_connectionString))
             {
-                string sql = "INSERT INTO Customers (CustomerName, PhoneNumber, BillAmount, BillDate, CustomerAddress, Type) VALUES (@Name, @Phone, @Amount, @Date, @Address, @Type)";
+                string sql = "INSERT INTO Customers (CustomerName, PhoneNumber, BillAmount, BillDate, Address, Type) VALUES (@Name, @Phone, @Amount, @Date, @Address, @Type)";
                 SqlCommand cmd = new SqlCommand(sql, conn);
                 cmd.Parameters.AddWithValue("@Name", customer.CustomerName);
                 cmd.Parameters.AddWithValue("@Phone", customer.PhoneNumber);
